@@ -17,7 +17,7 @@
   },
   "dependencies": {
     "@types/node": "^20.14.8",
-    "simple-git": "^3.36.0",
+    "simple-git": "^4.0.1",
     "ts-node": "^10.9.2",
     "typescript": "^5.4.5"
   },
